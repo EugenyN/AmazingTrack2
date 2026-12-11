@@ -4,8 +4,10 @@
     "references": [
         "AmazingTrack.Runtime",
         "Leopotam.EcsLite",
+        "Unity.TextMeshPro",
         "UnityEngine.TestRunner",
-        "UnityEditor.TestRunner"
+        "UnityEditor.TestRunner",
+        "Unity.PerformanceTesting"
     ],
     "includePlatforms": [],
     "excludePlatforms": [],

@@ -123,7 +123,7 @@ namespace AmazingTrack.Tests.PlayMode
             if (_world.GetPool<BallJumpingTag>().Has(ballEntity))
                 return; // in flight: input is suppressed anyway
 
-                        Vector3 dir = ball.WorldDir;
+            Vector3 dir = ball.WorldDir;
             Vector3 pos = ball.Pos;
             Vector3 sideDir = dir == Vector3.right ? Vector3.forward : Vector3.right;
 
